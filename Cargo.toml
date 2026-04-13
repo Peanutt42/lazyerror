@@ -1,0 +1,16 @@
+[workspace]
+members = [
+	"lazyerror_macro"
+]
+resolver = "2"
+
+[package]
+name = "lazyerror"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lazyerror_macro = { path = "./lazyerror_macro" }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "time"] }
